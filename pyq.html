@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PYQ Bank — UPSC Edge</title>
+    <meta name="description"
+        content="Browse year-wise, topic-wise UPSC Prelims and Mains PYQs with detailed explanations." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/pyq.css" />
+</head>
+
+<body>
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <div class="logo-icon"><span class="logo-chakra">⊕</span></div>
+            <div class="logo-text">
+                <span class="logo-name">UPSC<span class="logo-accent">Edge</span></span>
+                <span class="logo-tagline">IAS Prep Platform</span>
+            </div>
+        </div>
+        <nav class="sidebar-nav">
+            <div class="nav-section-label">Main</div>
+            <a href="index.html" class="nav-item"><span class="nav-icon">⌂</span><span
+                    class="nav-label">Dashboard</span></a>
+            <a href="pyq.html" class="nav-item active"><span class="nav-icon">📚</span><span class="nav-label">PYQ
+                    Bank</span></a>
+            <a href="newspaper.html" class="nav-item"><span class="nav-icon">🗞</span><span class="nav-label">Current
+                    Affairs</span><span class="nav-badge hot">Today</span></a>
+            <a href="tests.html" class="nav-item"><span class="nav-icon">✍</span><span class="nav-label">Practice
+                    Tests</span></a>
+            <div class="nav-section-label">Study</div>
+            <a href="mains.html" class="nav-item"><span class="nav-icon">🖊</span><span class="nav-label">Answer
+                    Writing</span></a>
+            <a href="syllabus.html" class="nav-item"><span class="nav-icon">📋</span><span class="nav-label">Syllabus
+                    Tracker</span></a>
+            <a href="notes.html" class="nav-item"><span class="nav-icon">📝</span><span class="nav-label">Notes &
+                    Highlights</span></a>
+            <div class="nav-section-label">Insights</div>
+            <a href="analytics.html" class="nav-item"><span class="nav-icon">📊</span><span
+                    class="nav-label">Analytics</span></a>
+            <a href="#" class="nav-item"><span class="nav-icon">🤖</span><span class="nav-label">AI Tutor</span><span
+                    class="nav-badge pro">AI</span></a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-card">
+                <div class="user-avatar">A</div>
+                <div class="user-info"><span class="user-name">Aspirant</span><span class="user-streak">🔥 12 day
+                        streak</span></div>
+                <div class="user-settings">⚙</div>
+            </div>
+        </div>
+    </aside>
+
+    <header class="mobile-topbar">
+        <button class="menu-btn" id="menuBtn">☰</button>
+        <span class="mobile-logo">UPSC<span class="logo-accent">Edge</span></span>
+        <div class="mobile-avatar">A</div>
+    </header>
+
+    <main class="main-content">
+        <div class="page-header">
+            <div class="header-left">
+                <h1 class="page-title">📚 PYQ Bank</h1>
+                <p class="page-subtitle">3,200+ questions · Prelims 2000–2024 · Mains 2013–2024 · With explanations</p>
+            </div>
+            <div class="header-right">
+                <div class="xp-display"><span class="xp-icon">⚡</span><span class="xp-val">4,280 XP</span></div>
+                <button class="btn-primary" id="startDrillBtn">
+                    <span>Start Drill</span><span class="btn-arrow">→</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar card">
+            <div class="filter-row">
+                <div class="filter-group">
+                    <label class="filter-label">Exam Stage</label>
+                    <div class="filter-pills" id="examFilter">
+                        <button class="f-pill active" data-filter="exam" data-val="all">All</button>
+                        <button class="f-pill" data-filter="exam" data-val="prelims">Prelims</button>
+                        <button class="f-pill" data-filter="exam" data-val="mains">Mains</button>
+                        <button class="f-pill" data-filter="exam" data-val="csat">CSAT</button>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Subject / Paper</label>
+                    <div class="filter-pills" id="subjectFilter">
+                        <button class="f-pill active" data-filter="subj" data-val="all">All</button>
+                        <button class="f-pill" data-filter="subj" data-val="polity">⚖️ Polity</button>
+                        <button class="f-pill" data-filter="subj" data-val="history">🏛️ History</button>
+                        <button class="f-pill" data-filter="subj" data-val="geography">🌏 Geography</button>
+                        <button class="f-pill" data-filter="subj" data-val="economy">📈 Economy</button>
+                        <button class="f-pill" data-filter="subj" data-val="science">🔬 Science</button>
+                        <button class="f-pill" data-filter="subj" data-val="environment">🌿 Environment</button>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Year Range</label>
+                    <div class="filter-pills">
+                        <button class="f-pill active" data-filter="year" data-val="all">All Years</button>
+                        <button class="f-pill" data-filter="year" data-val="2020-2024">2020–24</button>
+                        <button class="f-pill" data-filter="year" data-val="2015-2019">2015–19</button>
+                        <button class="f-pill" data-filter="year" data-val="2010-2014">2010–14</button>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Status</label>
+                    <div class="filter-pills">
+                        <button class="f-pill active" data-filter="status" data-val="all">All</button>
+                        <button class="f-pill" data-filter="status" data-val="unseen">🆕 Unseen</button>
+                        <button class="f-pill" data-filter="status" data-val="wrong">❌ Wrong</button>
+                        <button class="f-pill" data-filter="status" data-val="bookmarked">🔖 Saved</button>
+                    </div>
+                </div>
+            </div>
+            <div class="filter-bottom">
+                <div class="search-wrap">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" class="search-input" id="pyqSearch"
+                        placeholder="Search questions, keywords, topics..." />
+                </div>
+                <div class="filter-stats">
+                    Showing <strong id="qCount">12</strong> questions
+                    <button class="btn-secondary" style="padding:6px 14px;font-size:0.78rem;"
+                        onclick="resetFilters()">Reset</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PYQ List -->
+        <div class="pyq-layout">
+            <!-- Questions List -->
+            <div class="pyq-list" id="pyqList"></div>
+
+            <!-- Question Detail Panel -->
+            <div class="pyq-detail-panel" id="pyqDetail">
+                <div class="detail-placeholder">
+                    <div class="detail-placeholder-icon">📚</div>
+                    <h3>Select a question to view</h3>
+                    <p>Click any question from the list to see detailed explanation, analysis, and related topics.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <button class="ai-float-btn" id="aiFloatBtn" title="Ask AI Tutor"><span>🤖</span><span
+            class="ai-pulse"></span></button>
+    <div class="ai-panel" id="aiPanel">
+        <div class="ai-panel-header">
+            <div class="ai-panel-title"><span>🤖</span><span>AI Tutor</span><span class="ai-badge">Gemini</span></div>
+            <button class="ai-close" id="aiClose">✕</button>
+        </div>
+        <div class="ai-messages" id="aiMessages">
+            <div class="ai-msg ai-msg-bot">
+                <div class="ai-msg-avatar">🤖</div>
+                <div class="ai-msg-text">Select any PYQ and I'll give you detailed analysis, topic links, and exam
+                    strategy tips!</div>
+            </div>
+        </div>
+        <div class="ai-input-wrap">
+            <input type="text" class="ai-input" id="aiInput" placeholder="Ask about any UPSC topic..." />
+            <button class="ai-send" id="aiSend">➤</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/pyq.js"></script>
+</body>
+
+</html>

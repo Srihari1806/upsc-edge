@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practice Tests — UPSC Edge</title>
+    <meta name="description" content="Create custom Prelims/Mains mock tests on UPSC Edge." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/tests.css" />
+</head>
+
+<body>
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <div class="logo-icon"><span class="logo-chakra">⊕</span></div>
+            <div class="logo-text"><span class="logo-name">UPSC<span class="logo-accent">Edge</span></span><span
+                    class="logo-tagline">IAS Prep Platform</span></div>
+        </div>
+        <nav class="sidebar-nav">
+            <div class="nav-section-label">Main</div>
+            <a href="index.html" class="nav-item"><span class="nav-icon">⌂</span><span
+                    class="nav-label">Dashboard</span></a>
+            <a href="pyq.html" class="nav-item"><span class="nav-icon">📚</span><span class="nav-label">PYQ
+                    Bank</span></a>
+            <a href="newspaper.html" class="nav-item"><span class="nav-icon">🗞</span><span class="nav-label">Current
+                    Affairs</span></a>
+            <a href="tests.html" class="nav-item active"><span class="nav-icon">✍</span><span class="nav-label">Practice
+                    Tests</span></a>
+            <div class="nav-section-label">Study</div>
+            <a href="mains.html" class="nav-item"><span class="nav-icon">🖊</span><span class="nav-label">Answer
+                    Writing</span></a>
+            <a href="syllabus.html" class="nav-item"><span class="nav-icon">📋</span><span class="nav-label">Syllabus
+                    Tracker</span></a>
+            <a href="notes.html" class="nav-item"><span class="nav-icon">📝</span><span class="nav-label">Notes &
+                    Highlights</span></a>
+            <div class="nav-section-label">Insights</div>
+            <a href="analytics.html" class="nav-item"><span class="nav-icon">📊</span><span
+                    class="nav-label">Analytics</span></a>
+            <a href="#" class="nav-item"><span class="nav-icon">🤖</span><span class="nav-label">AI Tutor</span><span
+                    class="nav-badge pro">AI</span></a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-card">
+                <div class="user-avatar">A</div>
+                <div class="user-info"><span class="user-name">Aspirant</span><span class="user-streak">🔥 12 day
+                        streak</span></div>
+                <div class="user-settings">⚙</div>
+            </div>
+        </div>
+    </aside>
+    <header class="mobile-topbar"><button class="menu-btn" id="menuBtn">☰</button><span class="mobile-logo">UPSC<span
+                class="logo-accent">Edge</span></span>
+        <div class="mobile-avatar">A</div>
+    </header>
+
+    <main class="main-content">
+        <div class="page-header">
+            <div class="header-left">
+                <h1 class="page-title">✍ Practice Tests</h1>
+                <p class="page-subtitle">Custom mock tests · Full Prelims simulation · Adaptive quizzes</p>
+            </div>
+            <div class="header-right">
+                <div class="xp-display"><span>⚡</span><span>4,280 XP</span></div>
+            </div>
+        </div>
+
+        <div class="tests-grid">
+            <!-- Test Builder -->
+            <div class="card test-builder">
+                <div class="card-header">
+                    <h2 class="card-title">🛠 Custom Test Builder</h2>
+                    <span class="card-badge">Step-by-Step</span>
+                </div>
+                <div class="builder-steps">
+                    <!-- Step 1 -->
+                    <div class="builder-step active" id="step1">
+                        <div class="step-header"><span class="step-num">1</span><span class="step-title">Choose Exam
+                                Type</span></div>
+                        <div class="step-body">
+                            <div class="exam-type-cards" id="examTypeSelect">
+                                <div class="exam-type-card active" data-type="prelims">
+                                    <span class="et-icon">🎯</span>
+                                    <span class="et-name">Prelims</span>
+                                    <span class="et-info">100 Q · 2 hrs</span>
+                                </div>
+                                <div class="exam-type-card" data-type="mains">
+                                    <span class="et-icon">✍</span>
+                                    <span class="et-name">Mains GS</span>
+                                    <span class="et-info">20 Q · 3 hrs</span>
+                                </div>
+                                <div class="exam-type-card" data-type="csat">
+                                    <span class="et-icon">🔢</span>
+                                    <span class="et-name">CSAT</span>
+                                    <span class="et-info">80 Q · 2 hrs</span>
+                                </div>
+                                <div class="exam-type-card" data-type="custom">
+                                    <span class="et-icon">⚙️</span>
+                                    <span class="et-name">Custom</span>
+                                    <span class="et-info">You choose</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="builder-step" id="step2">
+                        <div class="step-header"><span class="step-num">2</span><span class="step-title">Select
+                                Subjects</span></div>
+                        <div class="step-body">
+                            <div class="subject-checkboxes" id="subjectCheckboxes">
+                                <label class="subj-check"><input type="checkbox" checked><span>⚖️ Polity</span><span
+                                        class="subj-q-count">284 Q</span></label>
+                                <label class="subj-check"><input type="checkbox" checked><span>🏛️ History</span><span
+                                        class="subj-q-count">312 Q</span></label>
+                                <label class="subj-check"><input type="checkbox" checked><span>🌏 Geography</span><span
+                                        class="subj-q-count">198 Q</span></label>
+                                <label class="subj-check"><input type="checkbox" checked><span>📈 Economy</span><span
+                                        class="subj-q-count">241 Q</span></label>
+                                <label class="subj-check"><input type="checkbox"><span>🔬 Science</span><span
+                                        class="subj-q-count">189 Q</span></label>
+                                <label class="subj-check"><input type="checkbox"><span>🌿 Environment</span><span
+                                        class="subj-q-count">156 Q</span></label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="builder-step" id="step3">
+                        <div class="step-header"><span class="step-num">3</span><span class="step-title">Test
+                                Settings</span></div>
+                        <div class="step-body">
+                            <div class="settings-row">
+                                <label class="setting-label">Total Questions</label>
+                                <div class="setting-slider-wrap">
+                                    <input type="range" min="10" max="100" value="50" class="setting-slider"
+                                        id="qSlider" />
+                                    <span class="slider-val" id="qSliderVal">50</span>
+                                </div>
+                            </div>
+                            <div class="settings-row">
+                                <label class="setting-label">Year Range</label>
+                                <div class="filter-pills" style="margin-top:8px">
+                                    <button class="f-pill active">All Years</button>
+                                    <button class="f-pill">2020-2024</button>
+                                    <button class="f-pill">2015-2019</button>
+                                </div>
+                            </div>
+                            <div class="settings-row">
+                                <label class="setting-label">Timer</label>
+                                <div class="toggle-row">
+                                    <div class="toggle-switch active" id="timerToggle"></div>
+                                    <span class="toggle-label">120 minutes</span>
+                                </div>
+                            </div>
+                            <div class="settings-row">
+                                <label class="setting-label">Negative Marking</label>
+                                <div class="toggle-row">
+                                    <div class="toggle-switch active" id="negMarkToggle"></div>
+                                    <span class="toggle-label">-⅓ for wrong</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="builder-summary card" id="builderSummary">
+                        <div class="bs-row"><span class="bs-label">Exam Type</span><span class="bs-val"
+                                id="bsType">Prelims</span></div>
+                        <div class="bs-row"><span class="bs-label">Questions</span><span class="bs-val"
+                                id="bsQ">50</span></div>
+                        <div class="bs-row"><span class="bs-label">Duration</span><span class="bs-val">120 min</span>
+                        </div>
+                        <div class="bs-row"><span class="bs-label">Difficulty Mix</span><span
+                                class="bs-val">Adaptive</span></div>
+                        <button class="btn-primary full-width" id="startTestBtn" style="margin-top:16px">
+                            ⚡ Generate & Start Test →
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Panel: Test History + Quick Tests -->
+            <div class="tests-right">
+                <!-- Quick Tests -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">⚡ Quick Tests</h2>
+                    </div>
+                    <div class="quick-tests-list">
+                        <div class="qt-item" id="qt-daily">
+                            <div class="qt-icon" style="background:rgba(99,102,241,0.15)">🎯</div>
+                            <div class="qt-info">
+                                <span class="qt-name">Daily Mini Quiz</span>
+                                <span class="qt-meta">10 Q · 15 min · Mixed topics</span>
+                            </div>
+                            <button class="qt-start-btn" id="qtDailyBtn">Start →</button>
+                        </div>
+                        <div class="qt-item" id="qt-polity">
+                            <div class="qt-icon" style="background:rgba(245,158,11,0.15)">⚖️</div>
+                            <div class="qt-info">
+                                <span class="qt-name">Polity Sprint</span>
+                                <span class="qt-meta">25 Q · 30 min · Polity only</span>
+                            </div>
+                            <button class="qt-start-btn">Start →</button>
+                        </div>
+                        <div class="qt-item" id="qt-current">
+                            <div class="qt-icon" style="background:rgba(16,185,129,0.15)">📰</div>
+                            <div class="qt-info">
+                                <span class="qt-name">Current Affairs Test</span>
+                                <span class="qt-meta">20 Q · Feb 2026</span>
+                            </div>
+                            <button class="qt-start-btn">Start →</button>
+                        </div>
+                        <div class="qt-item" id="qt-full">
+                            <div class="qt-icon" style="background:rgba(244,63,94,0.15)">🏆</div>
+                            <div class="qt-info">
+                                <span class="qt-name">Full Prelims Mock</span>
+                                <span class="qt-meta">100 Q · 2 hrs · UPSC pattern</span>
+                            </div>
+                            <button class="qt-start-btn">Start →</button>
+                        </div>
+                        <div class="qt-item" id="qt-csat">
+                            <div class="qt-icon" style="background:rgba(56,189,248,0.15)">🔢</div>
+                            <div class="qt-info">
+                                <span class="qt-name">CSAT Practice</span>
+                                <span class="qt-meta">40 Q · 1 hr · Comprehension + Math</span>
+                            </div>
+                            <button class="qt-start-btn">Start →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Test History -->
+                <div class="card" style="margin-top:20px">
+                    <div class="card-header">
+                        <h2 class="card-title">📋 Recent Attempts</h2><a href="analytics.html" class="card-link">Full
+                            Report →</a>
+                    </div>
+                    <div class="test-history">
+                        <div class="th-item">
+                            <div class="th-icon" style="background:rgba(16,185,129,0.15)">✓</div>
+                            <div class="th-info">
+                                <span class="th-name">Polity Sprint</span>
+                                <span class="th-meta">22 Feb · 25 Q</span>
+                            </div>
+                            <div class="th-score good">84%</div>
+                        </div>
+                        <div class="th-item">
+                            <div class="th-icon" style="background:rgba(245,158,11,0.15)">⚠</div>
+                            <div class="th-info">
+                                <span class="th-name">Economy Mock</span>
+                                <span class="th-meta">21 Feb · 50 Q</span>
+                            </div>
+                            <div class="th-score warn">58%</div>
+                        </div>
+                        <div class="th-item">
+                            <div class="th-icon" style="background:rgba(16,185,129,0.15)">✓</div>
+                            <div class="th-info">
+                                <span class="th-name">Daily Mini Quiz</span>
+                                <span class="th-meta">21 Feb · 10 Q</span>
+                            </div>
+                            <div class="th-score good">90%</div>
+                        </div>
+                        <div class="th-item">
+                            <div class="th-icon" style="background:rgba(99,102,241,0.15)">🏆</div>
+                            <div class="th-info">
+                                <span class="th-name">Full Prelims Mock</span>
+                                <span class="th-meta">20 Feb · 100 Q</span>
+                            </div>
+                            <div class="th-score good">71%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Active Test Modal (embedded) -->
+        <div class="test-modal" id="testModal" style="display:none">
+            <div class="test-modal-header">
+                <div class="test-modal-info">
+                    <span class="test-modal-name" id="testModalName">Daily Mini Quiz</span>
+                    <span class="test-modal-meta" id="testModalMeta">Question 1 of 10</span>
+                </div>
+                <div class="test-modal-timer" id="testModalTimer">15:00</div>
+                <button class="btn-secondary" style="padding:8px 16px;font-size:0.8rem" id="endTestBtn">End
+                    Test</button>
+            </div>
+            <div class="test-progress-bar">
+                <div class="test-progress-fill" id="testProgressFill" style="width:10%"></div>
+            </div>
+            <div class="test-body">
+                <div class="test-q-num" id="testQNum">Q1 · Polity</div>
+                <div class="test-question" id="testQuestion"></div>
+                <div class="test-options" id="testOptions"></div>
+                <div class="test-nav">
+                    <button class="btn-secondary test-nav-btn" id="testPrev" style="display:none">← Prev</button>
+                    <button class="btn-primary  test-nav-btn" id="testNext">Next →</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <button class="ai-float-btn" id="aiFloatBtn"><span>🤖</span><span class="ai-pulse"></span></button>
+    <div class="ai-panel" id="aiPanel">
+        <div class="ai-panel-header">
+            <div class="ai-panel-title"><span>🤖</span><span>AI Tutor</span><span class="ai-badge">Gemini</span></div>
+            <button class="ai-close" id="aiClose">✕</button>
+        </div>
+        <div class="ai-messages" id="aiMessages">
+            <div class="ai-msg ai-msg-bot">
+                <div class="ai-msg-avatar">🤖</div>
+                <div class="ai-msg-text">Ready to help you prep! Ask me anything about your test results or topics.
+                </div>
+            </div>
+        </div>
+        <div class="ai-input-wrap"><input type="text" class="ai-input" id="aiInput"
+                placeholder="Ask AI Tutor..." /><button class="ai-send" id="aiSend">➤</button></div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/tests.js"></script>
+</body>
+
+</html>

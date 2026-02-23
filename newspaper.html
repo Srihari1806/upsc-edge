@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Current Affairs — UPSC Edge</title>
+    <meta name="description"
+        content="Daily UPSC current affairs from The Hindu, Indian Express, PIB with syllabus-mapped analysis." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/newspaper.css" />
+</head>
+
+<body>
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <div class="logo-icon"><span class="logo-chakra">⊕</span></div>
+            <div class="logo-text"><span class="logo-name">UPSC<span class="logo-accent">Edge</span></span><span
+                    class="logo-tagline">IAS Prep Platform</span></div>
+        </div>
+        <nav class="sidebar-nav">
+            <div class="nav-section-label">Main</div>
+            <a href="index.html" class="nav-item"><span class="nav-icon">⌂</span><span
+                    class="nav-label">Dashboard</span></a>
+            <a href="pyq.html" class="nav-item"><span class="nav-icon">📚</span><span class="nav-label">PYQ
+                    Bank</span></a>
+            <a href="newspaper.html" class="nav-item active"><span class="nav-icon">🗞</span><span
+                    class="nav-label">Current Affairs</span><span class="nav-badge hot">Today</span></a>
+            <a href="tests.html" class="nav-item"><span class="nav-icon">✍</span><span class="nav-label">Practice
+                    Tests</span></a>
+            <div class="nav-section-label">Study</div>
+            <a href="mains.html" class="nav-item"><span class="nav-icon">🖊</span><span class="nav-label">Answer
+                    Writing</span></a>
+            <a href="syllabus.html" class="nav-item"><span class="nav-icon">📋</span><span class="nav-label">Syllabus
+                    Tracker</span></a>
+            <a href="notes.html" class="nav-item"><span class="nav-icon">📝</span><span class="nav-label">Notes &
+                    Highlights</span></a>
+            <div class="nav-section-label">Insights</div>
+            <a href="analytics.html" class="nav-item"><span class="nav-icon">📊</span><span
+                    class="nav-label">Analytics</span></a>
+            <a href="#" class="nav-item"><span class="nav-icon">🤖</span><span class="nav-label">AI Tutor</span><span
+                    class="nav-badge pro">AI</span></a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-card">
+                <div class="user-avatar">A</div>
+                <div class="user-info"><span class="user-name">Aspirant</span><span class="user-streak">🔥 12 day
+                        streak</span></div>
+                <div class="user-settings">⚙</div>
+            </div>
+        </div>
+    </aside>
+
+    <header class="mobile-topbar">
+        <button class="menu-btn" id="menuBtn">☰</button>
+        <span class="mobile-logo">UPSC<span class="logo-accent">Edge</span></span>
+        <div class="mobile-avatar">A</div>
+    </header>
+
+    <main class="main-content">
+        <div class="page-header">
+            <div class="header-left">
+                <h1 class="page-title">🗞 Current Affairs</h1>
+                <p class="page-subtitle">Monday, 23 Feb 2026 · 18 articles today · Sources: The Hindu, IE, PIB, Yojana
+                </p>
+            </div>
+            <div class="header-right">
+                <div class="xp-display"><span>⚡</span><span>4,280 XP</span></div>
+                <button class="btn-primary" id="markAllRead">✓ Mark All Read</button>
+            </div>
+        </div>
+
+        <!-- Source Tabs -->
+        <div class="source-tabs">
+            <button class="source-tab active" data-src="all">All Sources <span class="src-count">18</span></button>
+            <button class="source-tab" data-src="hindu">
+                <span class="src-dot hindu"></span> The Hindu <span class="src-count">7</span>
+            </button>
+            <button class="source-tab" data-src="ie">
+                <span class="src-dot ie"></span> Indian Express <span class="src-count">5</span>
+            </button>
+            <button class="source-tab" data-src="pib">
+                <span class="src-dot pib"></span> PIB <span class="src-count">4</span>
+            </button>
+            <button class="source-tab" data-src="yojana">
+                <span class="src-dot yojana"></span> Yojana/Kurukshetra <span class="src-count">2</span>
+            </button>
+        </div>
+
+        <!-- GS Filter -->
+        <div class="gs-filters">
+            <button class="gs-pill active" data-gs="all">All GS</button>
+            <button class="gs-pill" data-gs="GS1">GS1 · History &amp; Society</button>
+            <button class="gs-pill" data-gs="GS2">GS2 · Governance &amp; IR</button>
+            <button class="gs-pill" data-gs="GS3">GS3 · Economy &amp; Env</button>
+            <button class="gs-pill" data-gs="GS4">GS4 · Ethics</button>
+        </div>
+
+        <!-- News Layout -->
+        <div class="news-layout">
+            <!-- Article Feed -->
+            <div class="news-feed" id="newsFeed"></div>
+
+            <!-- Article Reader -->
+            <div class="article-reader" id="articleReader">
+                <div class="reader-placeholder">
+                    <div style="font-size:3rem;margin-bottom:16px">🗞</div>
+                    <h3 style="color:var(--text-secondary);font-size:1rem;margin-bottom:8px">Select an article to read
+                    </h3>
+                    <p style="color:var(--text-muted);font-size:0.82rem;line-height:1.6">Each article is curated and
+                        analyzed for UPSC relevance — with syllabus mapping, PYQ links, and exam strategy notes.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <button class="ai-float-btn" id="aiFloatBtn"><span>🤖</span><span class="ai-pulse"></span></button>
+    <div class="ai-panel" id="aiPanel">
+        <div class="ai-panel-header">
+            <div class="ai-panel-title"><span>🤖</span><span>AI Tutor</span><span class="ai-badge">Gemini</span></div>
+            <button class="ai-close" id="aiClose">✕</button>
+        </div>
+        <div class="ai-messages" id="aiMessages">
+            <div class="ai-msg ai-msg-bot">
+                <div class="ai-msg-avatar">🤖</div>
+                <div class="ai-msg-text">Ask me about any news item — I'll explain its UPSC relevance, related PYQs, and
+                    Mains potential!</div>
+            </div>
+        </div>
+        <div class="ai-input-wrap">
+            <input type="text" class="ai-input" id="aiInput" placeholder="Ask about today's news..." />
+            <button class="ai-send" id="aiSend">➤</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/newspaper.js"></script>
+</body>
+
+</html>

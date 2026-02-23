@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Answer Writing — UPSC Edge</title>
+    <meta name="description" content="Practice Mains answer writing with AI evaluation on UPSC Edge." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/mains.css" />
+</head>
+
+<body>
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <div class="logo-icon"><span class="logo-chakra">⊕</span></div>
+            <div class="logo-text"><span class="logo-name">UPSC<span class="logo-accent">Edge</span></span><span
+                    class="logo-tagline">IAS Prep Platform</span></div>
+        </div>
+        <nav class="sidebar-nav">
+            <div class="nav-section-label">Main</div>
+            <a href="index.html" class="nav-item"><span class="nav-icon">⌂</span><span
+                    class="nav-label">Dashboard</span></a>
+            <a href="pyq.html" class="nav-item"><span class="nav-icon">📚</span><span class="nav-label">PYQ
+                    Bank</span></a>
+            <a href="newspaper.html" class="nav-item"><span class="nav-icon">🗞</span><span class="nav-label">Current
+                    Affairs</span></a>
+            <a href="tests.html" class="nav-item"><span class="nav-icon">✍</span><span class="nav-label">Practice
+                    Tests</span></a>
+            <div class="nav-section-label">Study</div>
+            <a href="mains.html" class="nav-item active"><span class="nav-icon">🖊</span><span class="nav-label">Answer
+                    Writing</span></a>
+            <a href="syllabus.html" class="nav-item"><span class="nav-icon">📋</span><span class="nav-label">Syllabus
+                    Tracker</span></a>
+            <a href="notes.html" class="nav-item"><span class="nav-icon">📝</span><span class="nav-label">Notes &
+                    Highlights</span></a>
+            <div class="nav-section-label">Insights</div>
+            <a href="analytics.html" class="nav-item"><span class="nav-icon">📊</span><span
+                    class="nav-label">Analytics</span></a>
+            <a href="#" class="nav-item"><span class="nav-icon">🤖</span><span class="nav-label">AI Tutor</span><span
+                    class="nav-badge pro">AI</span></a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-card">
+                <div class="user-avatar">A</div>
+                <div class="user-info"><span class="user-name">Aspirant</span><span class="user-streak">🔥 12 day
+                        streak</span></div>
+                <div class="user-settings">⚙</div>
+            </div>
+        </div>
+    </aside>
+    <header class="mobile-topbar"><button class="menu-btn" id="menuBtn">☰</button><span class="mobile-logo">UPSC<span
+                class="logo-accent">Edge</span></span>
+        <div class="mobile-avatar">A</div>
+    </header>
+
+    <main class="main-content">
+        <div class="page-header">
+            <div class="header-left">
+                <h1 class="page-title">🖊 Mains Answer Writing</h1>
+                <p class="page-subtitle">Practice · AI Evaluation · Structure Guidance · Word Counter</p>
+            </div>
+            <div class="header-right">
+                <div class="xp-display"><span>⚡</span><span>4,280 XP</span></div>
+            </div>
+        </div>
+
+        <div class="mains-layout">
+            <!-- Question Panel -->
+            <div class="mains-left">
+                <!-- Question Selector -->
+                <div class="card question-selector">
+                    <div class="card-header">
+                        <h2 class="card-title">📋 Select Question</h2>
+                        <div class="filter-pills">
+                            <button class="f-pill active" data-gs="GS1">GS1</button>
+                            <button class="f-pill" data-gs="GS2">GS2</button>
+                            <button class="f-pill" data-gs="GS3">GS3</button>
+                            <button class="f-pill" data-gs="GS4">GS4</button>
+                            <button class="f-pill" data-gs="Essay">Essay</button>
+                        </div>
+                    </div>
+                    <div class="mains-q-list" id="mainsQList"></div>
+                </div>
+
+                <!-- Writing Area -->
+                <div class="card writing-area" id="writingArea" style="display:none">
+                    <div class="writing-header">
+                        <div class="active-q-display" id="activeQDisplay"></div>
+                        <div class="writing-controls">
+                            <div class="word-counter">
+                                <span id="wordCount">0</span> / <span id="wordLimit">250</span> words
+                            </div>
+                            <div class="wc-bar">
+                                <div class="wc-fill" id="wcFill" style="width:0%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Structure Hints -->
+                    <div class="structure-hints" id="structureHints">
+                        <div class="hint-card">
+                            <span class="hint-icon">🔰</span>
+                            <div><strong>Introduction</strong> — Context + Keyword definition (40 words)</div>
+                        </div>
+                        <div class="hint-card">
+                            <span class="hint-icon">📌</span>
+                            <div><strong>Body</strong> — 3-4 points with examples/data (150 words)</div>
+                        </div>
+                        <div class="hint-card">
+                            <span class="hint-icon">✅</span>
+                            <div><strong>Conclusion</strong> — Way forward / value statement (40 words)</div>
+                        </div>
+                    </div>
+
+                    <textarea class="answer-textarea" id="answerTextarea" placeholder="Start writing your answer here...
+
+Introduction: Set the context with 2-3 sentences.
+
+Body: Develop your answer with structured points, relevant examples, data, and government schemes.
+
+Conclusion: Provide a forward-looking statement or balanced view."></textarea>
+
+                    <div class="writing-footer">
+                        <button class="btn-secondary" id="clearAnswer">Clear</button>
+                        <button class="btn-secondary" id="saveAnswer">💾 Save Draft</button>
+                        <button class="btn-primary" id="submitForEval">🤖 AI Evaluate →</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Evaluation + History -->
+            <div class="mains-right">
+                <!-- AI Evaluation Panel -->
+                <div class="card eval-panel" id="evalPanel">
+                    <div class="eval-placeholder">
+                        <div style="font-size:2.5rem;margin-bottom:12px">🤖</div>
+                        <h3 style="color:var(--text-secondary);font-size:0.95rem;margin-bottom:8px">AI Evaluation</h3>
+                        <p style="color:var(--text-muted);font-size:0.8rem;line-height:1.6">Write your answer and click
+                            "AI Evaluate" to get instant feedback on structure, content, examples, and scoring
+                            potential.</p>
+                    </div>
+                </div>
+
+                <!-- Answer History -->
+                <div class="card" style="margin-top:20px">
+                    <div class="card-header">
+                        <h2 class="card-title">📋 My Answers</h2>
+                        <span class="card-badge">14 total</span>
+                    </div>
+                    <div class="answer-history">
+                        <div class="ah-item">
+                            <div class="ah-meta">
+                                <span class="ah-gs">GS2</span>
+                                <span class="ah-date">22 Feb</span>
+                            </div>
+                            <div class="ah-q">Discuss the significance of Article 21 in the context of prisoner rights.
+                            </div>
+                            <div class="ah-score">
+                                <span class="score-dot" style="background:var(--accent-emerald)"></span>
+                                <span class="score-val">AI Score: 14/20</span>
+                            </div>
+                        </div>
+                        <div class="ah-item">
+                            <div class="ah-meta">
+                                <span class="ah-gs">GS3</span>
+                                <span class="ah-date">21 Feb</span>
+                            </div>
+                            <div class="ah-q">What are the challenges in India's transition to renewable energy and what
+                                steps have been taken?</div>
+                            <div class="ah-score">
+                                <span class="score-dot" style="background:var(--accent-amber)"></span>
+                                <span class="score-val">AI Score: 11/20</span>
+                            </div>
+                        </div>
+                        <div class="ah-item">
+                            <div class="ah-meta">
+                                <span class="ah-gs">GS1</span>
+                                <span class="ah-date">20 Feb</span>
+                            </div>
+                            <div class="ah-q">The Bhakti movement democratized religion in medieval India. Critically
+                                examine.</div>
+                            <div class="ah-score">
+                                <span class="score-dot" style="background:var(--accent-emerald)"></span>
+                                <span class="score-val">AI Score: 16/20</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <button class="ai-float-btn" id="aiFloatBtn"><span>🤖</span><span class="ai-pulse"></span></button>
+    <div class="ai-panel" id="aiPanel">
+        <div class="ai-panel-header">
+            <div class="ai-panel-title"><span>🤖</span><span>AI Tutor</span><span class="ai-badge">Gemini</span></div>
+            <button class="ai-close" id="aiClose">✕</button>
+        </div>
+        <div class="ai-messages" id="aiMessages">
+            <div class="ai-msg ai-msg-bot">
+                <div class="ai-msg-avatar">🤖</div>
+                <div class="ai-msg-text">I can help structure your Mains answer, suggest examples, or evaluate your
+                    writing!</div>
+            </div>
+        </div>
+        <div class="ai-input-wrap"><input type="text" class="ai-input" id="aiInput"
+                placeholder="Ask AI Tutor..." /><button class="ai-send" id="aiSend">➤</button></div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/mains.js"></script>
+</body>
+
+</html>

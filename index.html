@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UPSC Edge — India's Smartest IAS Prep Platform</title>
+  <meta name="description" content="UPSC Edge is India's most powerful IAS exam preparation platform with PYQ Engine, Daily Current Affairs, Mains Answer Writing, AI Tutor, and Analytics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+  <!-- Ambient Background -->
+  <div class="ambient-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">
+        <span class="logo-chakra">⊕</span>
+      </div>
+      <div class="logo-text">
+        <span class="logo-name">UPSC<span class="logo-accent">Edge</span></span>
+        <span class="logo-tagline">IAS Prep Platform</span>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Main</div>
+      <a href="index.html" class="nav-item active" id="nav-dashboard">
+        <span class="nav-icon">⌂</span>
+        <span class="nav-label">Dashboard</span>
+        <span class="nav-badge new">Live</span>
+      </a>
+      <a href="pyq.html" class="nav-item" id="nav-pyq">
+        <span class="nav-icon">📚</span>
+        <span class="nav-label">PYQ Bank</span>
+      </a>
+      <a href="newspaper.html" class="nav-item" id="nav-newspaper">
+        <span class="nav-icon">🗞</span>
+        <span class="nav-label">Current Affairs</span>
+        <span class="nav-badge hot">Today</span>
+      </a>
+      <a href="tests.html" class="nav-item" id="nav-tests">
+        <span class="nav-icon">✍</span>
+        <span class="nav-label">Practice Tests</span>
+      </a>
+
+      <div class="nav-section-label">Study</div>
+      <a href="mains.html" class="nav-item" id="nav-mains">
+        <span class="nav-icon">🖊</span>
+        <span class="nav-label">Answer Writing</span>
+      </a>
+      <a href="syllabus.html" class="nav-item" id="nav-syllabus">
+        <span class="nav-icon">📋</span>
+        <span class="nav-label">Syllabus Tracker</span>
+      </a>
+      <a href="notes.html" class="nav-item" id="nav-notes">
+        <span class="nav-icon">📝</span>
+        <span class="nav-label">Notes & Highlights</span>
+      </a>
+
+      <div class="nav-section-label">Insights</div>
+      <a href="analytics.html" class="nav-item" id="nav-analytics">
+        <span class="nav-icon">📊</span>
+        <span class="nav-label">Analytics</span>
+      </a>
+      <a href="#" class="nav-item" id="nav-ai">
+        <span class="nav-icon">🤖</span>
+        <span class="nav-label">AI Tutor</span>
+        <span class="nav-badge pro">AI</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-card">
+        <div class="user-avatar">A</div>
+        <div class="user-info">
+          <span class="user-name">Aspirant</span>
+          <span class="user-streak">🔥 12 day streak</span>
+        </div>
+        <div class="user-settings">⚙</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Mobile Topbar -->
+  <header class="mobile-topbar">
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <span class="mobile-logo">UPSC<span class="logo-accent">Edge</span></span>
+    <div class="mobile-avatar">A</div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Top Header -->
+    <div class="page-header">
+      <div class="header-left">
+        <h1 class="page-title">Good Evening, Aspirant 👋</h1>
+        <p class="page-subtitle">Monday, 23 Feb 2026 · Day 47 of your prep journey</p>
+      </div>
+      <div class="header-right">
+        <div class="xp-display">
+          <span class="xp-icon">⚡</span>
+          <span class="xp-val">4,280 XP</span>
+        </div>
+        <button class="btn-primary" onclick="window.location='tests.html'">
+          <span>Start Practice</span>
+          <span class="btn-arrow">→</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Quick Stats Strip -->
+    <div class="stats-strip">
+      <div class="stat-chip">
+        <span class="stat-chip-icon">📖</span>
+        <div>
+          <span class="stat-chip-val">1,247</span>
+          <span class="stat-chip-label">PYQs Solved</span>
+        </div>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-chip-icon">🎯</span>
+        <div>
+          <span class="stat-chip-val">73%</span>
+          <span class="stat-chip-label">Accuracy</span>
+        </div>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-chip-icon">🔥</span>
+        <div>
+          <span class="stat-chip-val">12</span>
+          <span class="stat-chip-label">Day Streak</span>
+        </div>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-chip-icon">📰</span>
+        <div>
+          <span class="stat-chip-val">8</span>
+          <span class="stat-chip-label">News Read Today</span>
+        </div>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-chip-icon">🏆</span>
+        <div>
+          <span class="stat-chip-val">#342</span>
+          <span class="stat-chip-label">National Rank</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Grid -->
+    <div class="dashboard-grid">
+
+      <!-- Today's Plan -->
+      <div class="card card-today">
+        <div class="card-header">
+          <h2 class="card-title">📅 Today's Plan</h2>
+          <span class="card-badge">3/6 Done</span>
+        </div>
+        <div class="today-tasks">
+          <div class="task-item task-done">
+            <span class="task-check">✓</span>
+            <div class="task-body">
+              <span class="task-name">Morning News Digest</span>
+              <span class="task-meta">The Hindu + IE · 8 articles</span>
+            </div>
+            <span class="task-xp">+50 XP</span>
+          </div>
+          <div class="task-item task-done">
+            <span class="task-check">✓</span>
+            <div class="task-body">
+              <span class="task-name">Polity PYQ Drill</span>
+              <span class="task-meta">20 questions · 18 min</span>
+            </div>
+            <span class="task-xp">+120 XP</span>
+          </div>
+          <div class="task-item task-done">
+            <span class="task-check">✓</span>
+            <div class="task-body">
+              <span class="task-name">GS1 Mains Answer</span>
+              <span class="task-meta">1 answer · AI evaluated</span>
+            </div>
+            <span class="task-xp">+80 XP</span>
+          </div>
+          <div class="task-item task-active">
+            <span class="task-check active">◎</span>
+            <div class="task-body">
+              <span class="task-name">Economy Current Affairs</span>
+              <span class="task-meta">PIB Updates · 5 items</span>
+            </div>
+            <button class="task-btn" onclick="window.location='newspaper.html'">Start →</button>
+          </div>
+          <div class="task-item">
+            <span class="task-check todo">○</span>
+            <div class="task-body">
+              <span class="task-name">Environment Mock Test</span>
+              <span class="task-meta">30 questions · Full Prelims</span>
+            </div>
+            <button class="task-btn" onclick="window.location='tests.html'">Start →</button>
+          </div>
+          <div class="task-item">
+            <span class="task-check todo">○</span>
+            <div class="task-body">
+              <span class="task-name">Evening Revision</span>
+              <span class="task-meta">Bookmarks · 12 saved</span>
+            </div>
+            <button class="task-btn" onclick="window.location='notes.html'">Start →</button>
+          </div>
+        </div>
+        <div class="today-progress">
+          <div class="progress-label">
+            <span>Daily Goal</span>
+            <span>50%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width:50%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PYQ Snapshot -->
+      <div class="card card-pyq">
+        <div class="card-header">
+          <h2 class="card-title">📚 PYQ Engine</h2>
+          <a href="pyq.html" class="card-link">View All →</a>
+        </div>
+        <div class="pyq-subjects">
+          <div class="subject-card" onclick="window.location='pyq.html?subject=polity'" style="--accent:#6366f1">
+            <div class="subject-icon">⚖️</div>
+            <div class="subject-info">
+              <span class="subject-name">Polity</span>
+              <span class="subject-count">284 PYQs</span>
+            </div>
+            <div class="subject-progress-ring">
+              <svg viewBox="0 0 36 36">
+                <circle class="ring-bg" cx="18" cy="18" r="14"/>
+                <circle class="ring-fill" cx="18" cy="18" r="14" style="stroke-dasharray:62 100"/>
+              </svg>
+              <span class="ring-pct">62%</span>
+            </div>
+          </div>
+          <div class="subject-card" onclick="window.location='pyq.html?subject=history'" style="--accent:#f59e0b">
+            <div class="subject-icon">🏛️</div>
+            <div class="subject-info">
+              <span class="subject-name">History</span>
+              <span class="subject-count">312 PYQs</span>
+            </div>
+            <div class="subject-progress-ring">
+              <svg viewBox="0 0 36 36">
+                <circle class="ring-bg" cx="18" cy="18" r="14"/>
+                <circle class="ring-fill" cx="18" cy="18" r="14" style="stroke-dasharray:45 100;stroke:#f59e0b"/>
+              </svg>
+              <span class="ring-pct">45%</span>
+            </div>
+          </div>
+          <div class="subject-card" onclick="window.location='pyq.html?subject=geography'" style="--accent:#10b981">
+            <div class="subject-icon">🌏</div>
+            <div class="subject-info">
+              <span class="subject-name">Geography</span>
+              <span class="subject-count">198 PYQs</span>
+            </div>
+            <div class="subject-progress-ring">
+              <svg viewBox="0 0 36 36">
+                <circle class="ring-bg" cx="18" cy="18" r="14"/>
+                <circle class="ring-fill" cx="18" cy="18" r="14" style="stroke-dasharray:78 100;stroke:#10b981"/>
+              </svg>
+              <span class="ring-pct">78%</span>
+            </div>
+          </div>
+          <div class="subject-card" onclick="window.location='pyq.html?subject=economy'" style="--accent:#f43f5e">
+            <div class="subject-icon">📈</div>
+            <div class="subject-info">
+              <span class="subject-name">Economy</span>
+              <span class="subject-count">241 PYQs</span>
+            </div>
+            <div class="subject-progress-ring">
+              <svg viewBox="0 0 36 36">
+                <circle class="ring-bg" cx="18" cy="18" r="14"/>
+                <circle class="ring-fill" cx="18" cy="18" r="14" style="stroke-dasharray:38 100;stroke:#f43f5e"/>
+              </svg>
+              <span class="ring-pct">38%</span>
+            </div>
+          </div>
+        </div>
+        <button class="btn-secondary full-width" onclick="window.location='pyq.html'">Browse Full PYQ Bank</button>
+      </div>
+
+      <!-- Live News Feed -->
+      <div class="card card-news">
+        <div class="card-header">
+          <h2 class="card-title">🗞 Today's Affairs</h2>
+          <a href="newspaper.html" class="card-link">All News →</a>
+        </div>
+        <div class="news-list">
+          <div class="news-item" onclick="window.location='newspaper.html'">
+            <div class="news-source hindu">THE HINDU</div>
+            <p class="news-headline">Centre Unveils New Digital Agriculture Mission: ₹2,800 Cr for AI-Based Crop Advisory</p>
+            <div class="news-tags">
+              <span class="news-tag">Economy</span>
+              <span class="news-tag">GS3</span>
+              <span class="news-tag pyq-linked">🔗 PYQ Linked</span>
+            </div>
+          </div>
+          <div class="news-item" onclick="window.location='newspaper.html'">
+            <div class="news-source ie">INDIAN EXPRESS</div>
+            <p class="news-headline">SC Upholds Right to Speedy Trial as Fundamental Right under Article 21</p>
+            <div class="news-tags">
+              <span class="news-tag">Polity</span>
+              <span class="news-tag">GS2</span>
+              <span class="news-tag pyq-linked">🔗 PYQ Linked</span>
+            </div>
+          </div>
+          <div class="news-item" onclick="window.location='newspaper.html'">
+            <div class="news-source pib">PIB</div>
+            <p class="news-headline">India Ratifies UN Convention Against Cybercrime — Key Provisions & Implications</p>
+            <div class="news-tags">
+              <span class="news-tag">IR</span>
+              <span class="news-tag">GS2</span>
+            </div>
+          </div>
+          <div class="news-item" onclick="window.location='newspaper.html'">
+            <div class="news-source hindu">THE HINDU</div>
+            <p class="news-headline">Western Ghats Biodiversity Hotspot: New Species of Amphibian Discovered</p>
+            <div class="news-tags">
+              <span class="news-tag">Environment</span>
+              <span class="news-tag">GS3</span>
+              <span class="news-tag pyq-linked">🔗 PYQ Linked</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Performance Chart -->
+      <div class="card card-analytics">
+        <div class="card-header">
+          <h2 class="card-title">📊 7-Day Performance</h2>
+          <a href="analytics.html" class="card-link">Full Report →</a>
+        </div>
+        <div class="mini-chart">
+          <div class="chart-bars">
+            <div class="chart-col">
+              <div class="bar-wrap"><div class="bar" style="height:55%"></div></div>
+              <span class="bar-label">Mon</span>
+            </div>
+            <div class="chart-col">
+              <div class="bar-wrap"><div class="bar" style="height:72%"></div></div>
+              <span class="bar-label">Tue</span>
+            </div>
+            <div class="chart-col">
+              <div class="bar-wrap"><div class="bar" style="height:48%"></div></div>
+              <span class="bar-label">Wed</span>
+            </div>
+            <div class="chart-col">
+              <div class="bar-wrap"><div class="bar active-bar" style="height:81%"></div></div>
+              <span class="bar-label">Thu</span>
+            </div>
+            <div class="chart-col">
+              <div class="bar-wrap"><div class="bar" style="height:64%"></div></div>
+              <span class="bar-label">Fri</span>
+            </div>
+            <div class="chart-col">
+              <div class="bar-wrap"><div class="bar" style="height:90%"></div></div>
+              <span class="bar-label">Sat</span>
+            </div>
+            <div class="chart-col">
+              <div class="bar-wrap"><div class="bar today-bar" style="height:50%"></div></div>
+              <span class="bar-label">Today</span>
+            </div>
+          </div>
+          <div class="chart-legend">
+            <div class="legend-item"><span class="leg-dot" style="background:#6366f1"></span> Accuracy %</div>
+          </div>
+        </div>
+        <div class="analytics-chips">
+          <div class="a-chip">
+            <span class="a-chip-val">+8%</span>
+            <span class="a-chip-label">vs last week</span>
+          </div>
+          <div class="a-chip">
+            <span class="a-chip-val">Polity</span>
+            <span class="a-chip-label">Top Subject</span>
+          </div>
+          <div class="a-chip weak">
+            <span class="a-chip-val">Economy</span>
+            <span class="a-chip-label">Needs Work</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Syllabus Heatmap Preview -->
+      <div class="card card-syllabus">
+        <div class="card-header">
+          <h2 class="card-title">📋 Syllabus Coverage</h2>
+          <a href="syllabus.html" class="card-link">Full Tracker →</a>
+        </div>
+        <div class="heatmap-grid" id="dashboardHeatmap"></div>
+        <div class="coverage-summary">
+          <div class="cov-item">
+            <span class="cov-dot" style="background:#10b981"></span>
+            <span>Covered (61%)</span>
+          </div>
+          <div class="cov-item">
+            <span class="cov-dot" style="background:#f59e0b"></span>
+            <span>In Progress (18%)</span>
+          </div>
+          <div class="cov-item">
+            <span class="cov-dot" style="background:#1e293b"></span>
+            <span>Pending (21%)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mains CTA -->
+      <div class="card card-mains-cta">
+        <div class="mains-cta-bg"></div>
+        <div class="mains-cta-content">
+          <div class="mains-icon">🖊</div>
+          <h3>Practice Answer Writing</h3>
+          <p>Write, submit & get AI evaluation on your Mains answers. Structured feedback on structure, examples & depth.</p>
+          <button class="btn-primary" onclick="window.location='mains.html'">Start Writing →</button>
+        </div>
+      </div>
+
+      <!-- Quick Actions -->
+      <div class="card card-quickactions">
+        <div class="card-header">
+          <h2 class="card-title">⚡ Quick Actions</h2>
+        </div>
+        <div class="quick-grid">
+          <button class="quick-btn" onclick="window.location='pyq.html'" id="qa-prelims">
+            <span class="quick-icon">🎯</span>
+            <span>Prelims PYQ</span>
+          </button>
+          <button class="quick-btn" onclick="window.location='pyq.html?type=mains'" id="qa-mains">
+            <span class="quick-icon">📝</span>
+            <span>Mains PYQ</span>
+          </button>
+          <button class="quick-btn" onclick="window.location='tests.html'" id="qa-mock">
+            <span class="quick-icon">⏱</span>
+            <span>Mock Test</span>
+          </button>
+          <button class="quick-btn" onclick="window.location='newspaper.html'" id="qa-news">
+            <span class="quick-icon">📰</span>
+            <span>Today's News</span>
+          </button>
+          <button class="quick-btn" onclick="window.location='notes.html'" id="qa-bookmarks">
+            <span class="quick-icon">🔖</span>
+            <span>Bookmarks</span>
+          </button>
+          <button class="quick-btn" onclick="window.location='analytics.html'" id="qa-analytics">
+            <span class="quick-icon">📊</span>
+            <span>My Stats</span>
+          </button>
+        </div>
+      </div>
+
+    </div><!-- end dashboard-grid -->
+  </main>
+
+  <!-- AI Tutor Float Button -->
+  <button class="ai-float-btn" id="aiFloatBtn" title="Ask AI Tutor">
+    <span>🤖</span>
+    <span class="ai-pulse"></span>
+  </button>
+
+  <!-- AI Tutor Panel -->
+  <div class="ai-panel" id="aiPanel">
+    <div class="ai-panel-header">
+      <div class="ai-panel-title">
+        <span>🤖</span>
+        <span>AI Tutor</span>
+        <span class="ai-badge">Gemini</span>
+      </div>
+      <button class="ai-close" id="aiClose">✕</button>
+    </div>
+    <div class="ai-messages" id="aiMessages">
+      <div class="ai-msg ai-msg-bot">
+        <div class="ai-msg-avatar">🤖</div>
+        <div class="ai-msg-text">Namaste! I'm your UPSC AI Tutor. Ask me anything — concepts, PYQs explained, current affairs analysis, or Mains answer tips!</div>
+      </div>
+    </div>
+    <div class="ai-input-wrap">
+      <input type="text" class="ai-input" id="aiInput" placeholder="Ask about any UPSC topic..." />
+      <button class="ai-send" id="aiSend">➤</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

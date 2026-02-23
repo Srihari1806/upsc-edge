@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Syllabus Tracker — UPSC Edge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/syllabus.css" />
+</head>
+
+<body>
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <div class="logo-icon"><span class="logo-chakra">⊕</span></div>
+            <div class="logo-text"><span class="logo-name">UPSC<span class="logo-accent">Edge</span></span><span
+                    class="logo-tagline">IAS Prep Platform</span></div>
+        </div>
+        <nav class="sidebar-nav">
+            <div class="nav-section-label">Main</div>
+            <a href="index.html" class="nav-item"><span class="nav-icon">⌂</span><span
+                    class="nav-label">Dashboard</span></a>
+            <a href="pyq.html" class="nav-item"><span class="nav-icon">📚</span><span class="nav-label">PYQ
+                    Bank</span></a>
+            <a href="newspaper.html" class="nav-item"><span class="nav-icon">🗞</span><span class="nav-label">Current
+                    Affairs</span></a>
+            <a href="tests.html" class="nav-item"><span class="nav-icon">✍</span><span class="nav-label">Practice
+                    Tests</span></a>
+            <div class="nav-section-label">Study</div>
+            <a href="mains.html" class="nav-item"><span class="nav-icon">🖊</span><span class="nav-label">Answer
+                    Writing</span></a>
+            <a href="syllabus.html" class="nav-item active"><span class="nav-icon">📋</span><span
+                    class="nav-label">Syllabus Tracker</span></a>
+            <a href="notes.html" class="nav-item"><span class="nav-icon">📝</span><span class="nav-label">Notes &
+                    Highlights</span></a>
+            <div class="nav-section-label">Insights</div>
+            <a href="analytics.html" class="nav-item"><span class="nav-icon">📊</span><span
+                    class="nav-label">Analytics</span></a>
+            <a href="#" class="nav-item"><span class="nav-icon">🤖</span><span class="nav-label">AI Tutor</span><span
+                    class="nav-badge pro">AI</span></a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-card">
+                <div class="user-avatar">A</div>
+                <div class="user-info"><span class="user-name">Aspirant</span><span class="user-streak">🔥 12 day
+                        streak</span></div>
+                <div class="user-settings">⚙</div>
+            </div>
+        </div>
+    </aside>
+    <header class="mobile-topbar"><button class="menu-btn" id="menuBtn">☰</button><span class="mobile-logo">UPSC<span
+                class="logo-accent">Edge</span></span>
+        <div class="mobile-avatar">A</div>
+    </header>
+
+    <main class="main-content">
+        <div class="page-header">
+            <div class="header-left">
+                <h1 class="page-title">📋 Syllabus Tracker</h1>
+                <p class="page-subtitle">UPSC Prelims + Mains GS1-GS4 · Micro-topic coverage with PYQ mapping</p>
+            </div>
+            <div class="header-right">
+                <div class="xp-display"><span>⚡</span><span>4,280 XP</span></div>
+            </div>
+        </div>
+
+        <!-- Overall Coverage -->
+        <div class="coverage-header card" style="margin-bottom:20px">
+            <div class="coverage-stats">
+                <div class="cov-big"><span class="cov-big-val">61%</span><span class="cov-big-label">Overall
+                        Coverage</span></div>
+                <div class="cov-seg" style="--c:var(--accent-emerald)"><span class="cs-val">42%</span><span
+                        class="cs-label">Prelims</span></div>
+                <div class="cov-seg" style="--c:var(--accent-indigo)"><span class="cs-val">35%</span><span
+                        class="cs-label">GS1</span></div>
+                <div class="cov-seg" style="--c:var(--accent-amber)"><span class="cs-val">48%</span><span
+                        class="cs-label">GS2</span></div>
+                <div class="cov-seg" style="--c:var(--accent-rose)"><span class="cs-val">29%</span><span
+                        class="cs-label">GS3</span></div>
+                <div class="cov-seg" style="--c:#a78bfa"><span class="cs-val">55%</span><span
+                        class="cs-label">GS4</span></div>
+            </div>
+            <div class="coverage-bar-wide">
+                <div class="cbw-fill" style="width:61%"></div>
+            </div>
+        </div>
+
+        <!-- Syllabus Sections -->
+        <div class="syllabus-grid" id="syllabusGrid"></div>
+    </main>
+
+    <button class="ai-float-btn" id="aiFloatBtn"><span>🤖</span><span class="ai-pulse"></span></button>
+    <div class="ai-panel" id="aiPanel">
+        <div class="ai-panel-header">
+            <div class="ai-panel-title"><span>🤖</span><span>AI Tutor</span><span class="ai-badge">Gemini</span></div>
+            <button class="ai-close" id="aiClose">✕</button>
+        </div>
+        <div class="ai-messages" id="aiMessages">
+            <div class="ai-msg ai-msg-bot">
+                <div class="ai-msg-avatar">🤖</div>
+                <div class="ai-msg-text">Ask me to suggest what to study next based on your weak areas!</div>
+            </div>
+        </div>
+        <div class="ai-input-wrap"><input type="text" class="ai-input" id="aiInput"
+                placeholder="Ask about syllabus..." /><button class="ai-send" id="aiSend">➤</button></div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/syllabus.js"></script>
+</body>
+
+</html>

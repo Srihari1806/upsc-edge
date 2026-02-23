@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes & Highlights — UPSC Edge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/notes.css" />
+</head>
+
+<body>
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <div class="logo-icon"><span class="logo-chakra">⊕</span></div>
+            <div class="logo-text"><span class="logo-name">UPSC<span class="logo-accent">Edge</span></span><span
+                    class="logo-tagline">IAS Prep Platform</span></div>
+        </div>
+        <nav class="sidebar-nav">
+            <div class="nav-section-label">Main</div>
+            <a href="index.html" class="nav-item"><span class="nav-icon">⌂</span><span
+                    class="nav-label">Dashboard</span></a>
+            <a href="pyq.html" class="nav-item"><span class="nav-icon">📚</span><span class="nav-label">PYQ
+                    Bank</span></a>
+            <a href="newspaper.html" class="nav-item"><span class="nav-icon">🗞</span><span class="nav-label">Current
+                    Affairs</span></a>
+            <a href="tests.html" class="nav-item"><span class="nav-icon">✍</span><span class="nav-label">Practice
+                    Tests</span></a>
+            <div class="nav-section-label">Study</div>
+            <a href="mains.html" class="nav-item"><span class="nav-icon">🖊</span><span class="nav-label">Answer
+                    Writing</span></a>
+            <a href="syllabus.html" class="nav-item"><span class="nav-icon">📋</span><span class="nav-label">Syllabus
+                    Tracker</span></a>
+            <a href="notes.html" class="nav-item active"><span class="nav-icon">📝</span><span class="nav-label">Notes &
+                    Highlights</span></a>
+            <div class="nav-section-label">Insights</div>
+            <a href="analytics.html" class="nav-item"><span class="nav-icon">📊</span><span
+                    class="nav-label">Analytics</span></a>
+            <a href="#" class="nav-item"><span class="nav-icon">🤖</span><span class="nav-label">AI Tutor</span><span
+                    class="nav-badge pro">AI</span></a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-card">
+                <div class="user-avatar">A</div>
+                <div class="user-info"><span class="user-name">Aspirant</span><span class="user-streak">🔥 12 day
+                        streak</span></div>
+                <div class="user-settings">⚙</div>
+            </div>
+        </div>
+    </aside>
+    <header class="mobile-topbar"><button class="menu-btn" id="menuBtn">☰</button><span class="mobile-logo">UPSC<span
+                class="logo-accent">Edge</span></span>
+        <div class="mobile-avatar">A</div>
+    </header>
+
+    <main class="main-content">
+        <div class="page-header">
+            <div class="header-left">
+                <h1 class="page-title">📝 Notes & Highlights</h1>
+                <p class="page-subtitle">Your personal knowledge base · 38 notes · 14 notebooks</p>
+            </div>
+            <div class="header-right">
+                <div class="xp-display"><span>⚡</span><span>4,280 XP</span></div>
+                <button class="btn-primary" id="newNoteBtn">+ New Note</button>
+            </div>
+        </div>
+
+        <div class="notes-layout">
+            <!-- Sidebar: Notebooks -->
+            <div class="notebooks-panel card">
+                <div class="card-header">
+                    <h2 class="card-title" style="font-size:0.82rem">📚 Notebooks</h2>
+                </div>
+                <div class="notebook-list">
+                    <div class="notebook-item active" data-nb="all">
+                        <span class="nb-icon">📋</span><span class="nb-name">All Notes</span><span
+                            class="nb-count">38</span>
+                    </div>
+                    <div class="notebook-item" data-nb="polity">
+                        <span class="nb-icon">⚖️</span><span class="nb-name">Polity</span><span
+                            class="nb-count">12</span>
+                    </div>
+                    <div class="notebook-item" data-nb="history">
+                        <span class="nb-icon">🏛️</span><span class="nb-name">History</span><span
+                            class="nb-count">8</span>
+                    </div>
+                    <div class="notebook-item" data-nb="economy">
+                        <span class="nb-icon">📈</span><span class="nb-name">Economy</span><span
+                            class="nb-count">7</span>
+                    </div>
+                    <div class="notebook-item" data-nb="environment">
+                        <span class="nb-icon">🌿</span><span class="nb-name">Environment</span><span
+                            class="nb-count">5</span>
+                    </div>
+                    <div class="notebook-item" data-nb="current">
+                        <span class="nb-icon">🗞</span><span class="nb-name">Current Affairs</span><span
+                            class="nb-count">6</span>
+                    </div>
+                </div>
+                <!-- Tags -->
+                <div style="padding:16px;border-top:1px solid var(--border);margin-top:8px">
+                    <div
+                        style="font-size:0.65rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--text-muted);margin-bottom:10px">
+                        Tags</div>
+                    <div class="tags-cloud" id="tagsCloud">
+                        <span class="note-tag">Important</span><span class="note-tag">Revision</span>
+                        <span class="note-tag">PYQ Linked</span><span class="note-tag">Scheme</span>
+                        <span class="note-tag">Article</span><span class="note-tag">Amendment</span>
+                        <span class="note-tag">Data</span><span class="note-tag">Committee</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notes Grid -->
+            <div class="notes-area">
+                <div class="notes-search">
+                    <input type="text" id="noteSearch" class="search-input" placeholder="🔍 Search notes..." />
+                </div>
+                <div class="notes-grid" id="notesGrid"></div>
+            </div>
+
+            <!-- Note Editor -->
+            <div class="note-editor card" id="noteEditor" style="display:none">
+                <div class="ne-header">
+                    <input type="text" class="ne-title-input" id="neTitleInput" placeholder="Note title..." />
+                    <button class="ne-close btn-secondary" style="padding:5px 10px;font-size:0.75rem"
+                        id="neClose">✕</button>
+                </div>
+                <div class="ne-meta">
+                    <select class="ne-notebook-sel" id="neNotebook">
+                        <option>Polity</option>
+                        <option>History</option>
+                        <option>Economy</option>
+                        <option>Environment</option>
+                        <option>Current Affairs</option>
+                    </select>
+                    <input type="text" class="ne-tags-input" placeholder="Add tags..." />
+                </div>
+                <textarea class="ne-body" id="neBody"
+                    placeholder="Write your note here...&#10;&#10;Supports plain text — use • for bullet points"></textarea>
+                <div class="ne-actions">
+                    <button class="btn-secondary" id="deleteNoteBtn">🗑 Delete</button>
+                    <button class="btn-primary" id="saveNoteBtn">💾 Save Note</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <button class="ai-float-btn" id="aiFloatBtn"><span>🤖</span><span class="ai-pulse"></span></button>
+    <div class="ai-panel" id="aiPanel">
+        <div class="ai-panel-header">
+            <div class="ai-panel-title"><span>🤖</span><span>AI Tutor</span><span class="ai-badge">Gemini</span></div>
+            <button class="ai-close" id="aiClose">✕</button>
+        </div>
+        <div class="ai-messages" id="aiMessages">
+            <div class="ai-msg ai-msg-bot">
+                <div class="ai-msg-avatar">🤖</div>
+                <div class="ai-msg-text">I can summarize, expand, or quiz you on any note!</div>
+            </div>
+        </div>
+        <div class="ai-input-wrap"><input type="text" class="ai-input" id="aiInput"
+                placeholder="Ask about your notes..." /><button class="ai-send" id="aiSend">➤</button></div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/notes.js"></script>
+</body>
+
+</html>

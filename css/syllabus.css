@@ -1,0 +1,220 @@
+/* SYLLABUS TRACKER CSS */
+.coverage-header {
+    padding: 24px;
+}
+
+.coverage-stats {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.cov-big {
+    text-align: center;
+    padding: 0 16px;
+    border-right: 1px solid var(--border);
+}
+
+.cov-big-val {
+    font-size: 2.5rem;
+    font-weight: 900;
+    display: block;
+    background: var(--grad-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.cov-big-label {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.cov-seg {
+    text-align: center;
+}
+
+.cs-val {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--c, var(--accent-indigo));
+}
+
+.cs-label {
+    display: block;
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.coverage-bar-wide {
+    height: 8px;
+    border-radius: 99px;
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.cbw-fill {
+    height: 100%;
+    background: var(--grad-primary);
+    border-radius: 99px;
+    transition: width 1.5s ease;
+}
+
+.syllabus-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.syllabus-section {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    backdrop-filter: blur(20px);
+}
+
+.ss-header {
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+}
+
+.ss-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.ss-icon {
+    font-size: 1.2rem;
+}
+
+.ss-pct {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--accent-indigo);
+}
+
+.ss-chevron {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    transition: transform 0.3s;
+}
+
+.ss-header.expanded .ss-chevron {
+    transform: rotate(90deg);
+}
+
+.ss-progress {
+    height: 3px;
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.ss-prog-fill {
+    height: 100%;
+    background: var(--grad-primary);
+    transition: width 1s ease;
+}
+
+.ss-topics {
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+}
+
+.ss-topics.expanded {
+    max-height: 1000px;
+}
+
+.topic-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: var(--radius-sm);
+    background: var(--bg-glass);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.topic-item:hover {
+    background: rgba(99, 102, 241, 0.07);
+}
+
+.topic-status {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    flex-shrink: 0;
+    border: 1.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.65rem;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.topic-status.done {
+    background: rgba(16, 185, 129, 0.3);
+    border-color: var(--accent-emerald);
+    color: var(--accent-emerald);
+}
+
+.topic-status.progress {
+    background: rgba(245, 158, 11, 0.3);
+    border-color: var(--accent-amber);
+    color: var(--accent-amber);
+}
+
+.topic-status.todo {
+    background: transparent;
+}
+
+.topic-name {
+    flex: 1;
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.topic-pyq {
+    font-size: 0.62rem;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background: rgba(99, 102, 241, 0.1);
+    color: var(--accent-indigo);
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+@media (max-width: 1100px) {
+    .syllabus-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .syllabus-grid {
+        grid-template-columns: 1fr;
+    }
+}

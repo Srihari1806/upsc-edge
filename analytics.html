@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analytics — UPSC Edge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/analytics.css" />
+</head>
+
+<body>
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-logo">
+            <div class="logo-icon"><span class="logo-chakra">⊕</span></div>
+            <div class="logo-text"><span class="logo-name">UPSC<span class="logo-accent">Edge</span></span><span
+                    class="logo-tagline">IAS Prep Platform</span></div>
+        </div>
+        <nav class="sidebar-nav">
+            <div class="nav-section-label">Main</div>
+            <a href="index.html" class="nav-item"><span class="nav-icon">⌂</span><span
+                    class="nav-label">Dashboard</span></a>
+            <a href="pyq.html" class="nav-item"><span class="nav-icon">📚</span><span class="nav-label">PYQ
+                    Bank</span></a>
+            <a href="newspaper.html" class="nav-item"><span class="nav-icon">🗞</span><span class="nav-label">Current
+                    Affairs</span></a>
+            <a href="tests.html" class="nav-item"><span class="nav-icon">✍</span><span class="nav-label">Practice
+                    Tests</span></a>
+            <div class="nav-section-label">Study</div>
+            <a href="mains.html" class="nav-item"><span class="nav-icon">🖊</span><span class="nav-label">Answer
+                    Writing</span></a>
+            <a href="syllabus.html" class="nav-item"><span class="nav-icon">📋</span><span class="nav-label">Syllabus
+                    Tracker</span></a>
+            <a href="notes.html" class="nav-item"><span class="nav-icon">📝</span><span class="nav-label">Notes &
+                    Highlights</span></a>
+            <div class="nav-section-label">Insights</div>
+            <a href="analytics.html" class="nav-item active"><span class="nav-icon">📊</span><span
+                    class="nav-label">Analytics</span></a>
+            <a href="#" class="nav-item"><span class="nav-icon">🤖</span><span class="nav-label">AI Tutor</span><span
+                    class="nav-badge pro">AI</span></a>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="user-card">
+                <div class="user-avatar">A</div>
+                <div class="user-info"><span class="user-name">Aspirant</span><span class="user-streak">🔥 12 day
+                        streak</span></div>
+                <div class="user-settings">⚙</div>
+            </div>
+        </div>
+    </aside>
+    <header class="mobile-topbar"><button class="menu-btn" id="menuBtn">☰</button><span class="mobile-logo">UPSC<span
+                class="logo-accent">Edge</span></span>
+        <div class="mobile-avatar">A</div>
+    </header>
+
+    <main class="main-content">
+        <div class="page-header">
+            <div class="header-left">
+                <h1 class="page-title">📊 Analytics & Progress</h1>
+                <p class="page-subtitle">Your complete performance dashboard · 47 days of prep tracked</p>
+            </div>
+            <div class="header-right">
+                <div class="xp-display"><span>⚡</span><span>4,280 XP</span></div>
+                <div class="filter-pills">
+                    <button class="f-pill active" data-range="7d">7 Days</button>
+                    <button class="f-pill" data-range="30d">30 Days</button>
+                    <button class="f-pill" data-range="all">All Time</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Big Stats -->
+        <div class="big-stats-grid">
+            <div class="big-stat-card">
+                <div class="bsc-icon" style="background:rgba(99,102,241,0.15)">📖</div>
+                <div class="bsc-val">1,247</div>
+                <div class="bsc-label">PYQs Solved</div>
+                <div class="bsc-trend up">↑ +89 this week</div>
+            </div>
+            <div class="big-stat-card">
+                <div class="bsc-icon" style="background:rgba(16,185,129,0.15)">🎯</div>
+                <div class="bsc-val">73.2%</div>
+                <div class="bsc-label">Overall Accuracy</div>
+                <div class="bsc-trend up">↑ +5.3% vs last month</div>
+            </div>
+            <div class="big-stat-card">
+                <div class="bsc-icon" style="background:rgba(245,158,11,0.15)">🔥</div>
+                <div class="bsc-val">12</div>
+                <div class="bsc-label">Day Streak</div>
+                <div class="bsc-trend up">↑ Best: 18 days</div>
+            </div>
+            <div class="big-stat-card">
+                <div class="bsc-icon" style="background:rgba(244,63,94,0.15)">🏆</div>
+                <div class="bsc-val">#342</div>
+                <div class="bsc-label">National Rank</div>
+                <div class="bsc-trend up">↑ +158 positions</div>
+            </div>
+            <div class="big-stat-card">
+                <div class="bsc-icon" style="background:rgba(56,189,248,0.15)">⏱</div>
+                <div class="bsc-val">186 hrs</div>
+                <div class="bsc-label">Study Time</div>
+                <div class="bsc-trend">4h avg/day</div>
+            </div>
+            <div class="big-stat-card">
+                <div class="bsc-icon" style="background:rgba(167,139,250,0.15)">🖊</div>
+                <div class="bsc-val">14</div>
+                <div class="bsc-label">Mains Answers</div>
+                <div class="bsc-trend up">↑ Avg score 13.4/20</div>
+            </div>
+        </div>
+
+        <div class="analytics-main-grid">
+            <!-- Weekly Performance Chart -->
+            <div class="card chart-card">
+                <div class="card-header">
+                    <h2 class="card-title">📈 Weekly Accuracy Trend</h2>
+                </div>
+                <div class="line-chart" id="lineChart">
+                    <div class="lc-area">
+                        <div class="lc-labels-y">
+                            <span>100%</span><span>75%</span><span>50%</span><span>25%</span><span>0%</span>
+                        </div>
+                        <div class="lc-plot" id="lcPlot">
+                            <svg viewBox="0 0 700 200" preserveAspectRatio="none" id="lcSvg">
+                                <defs>
+                                    <linearGradient id="lineGrad" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#6366f1" stop-opacity="0.3" />
+                                        <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+                                    </linearGradient>
+                                </defs>
+                                <path id="lcFill" fill="url(#lineGrad)" />
+                                <path id="lcLine" fill="none" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <g id="lcDots"></g>
+                            </svg>
+                        </div>
+                        <div class="lc-labels-x" id="lcLabelsX"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Subject Breakdown -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">📊 Subject Accuracy</h2>
+                </div>
+                <div class="subject-bars">
+                    <div class="sb-item">
+                        <div class="sb-top"><span class="sb-name">⚖️ Polity</span><span class="sb-val good">84%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width:84%"></div>
+                        </div>
+                    </div>
+                    <div class="sb-item">
+                        <div class="sb-top"><span class="sb-name">🌏 Geography</span><span
+                                class="sb-val good">79%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width:79%;background:var(--grad-emerald)"></div>
+                        </div>
+                    </div>
+                    <div class="sb-item">
+                        <div class="sb-top"><span class="sb-name">🏛️ History</span><span class="sb-val">72%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width:72%;background:var(--grad-gold)"></div>
+                        </div>
+                    </div>
+                    <div class="sb-item">
+                        <div class="sb-top"><span class="sb-name">🌿 Environment</span><span class="sb-val">68%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill"
+                                style="width:68%;background:linear-gradient(135deg,#10b981,#059669)"></div>
+                        </div>
+                    </div>
+                    <div class="sb-item">
+                        <div class="sb-top"><span class="sb-name">🔬 Science</span><span class="sb-val">65%</span></div>
+                        <div class="progress-bar">
+                            <div class="progress-fill"
+                                style="width:65%;background:linear-gradient(135deg,#38bdf8,#0ea5e9)"></div>
+                        </div>
+                    </div>
+                    <div class="sb-item">
+                        <div class="sb-top"><span class="sb-name">📈 Economy</span><span class="sb-val bad">52%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill"
+                                style="width:52%;background:linear-gradient(135deg,#f43f5e,#e11d48)"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Activity Calendar -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">📅 Activity Heatmap</h2><span
+                        style="font-size:0.72rem;color:var(--text-muted)">Last 10 weeks</span>
+                </div>
+                <div class="activity-calendar" id="activityCal"></div>
+                <div class="cal-legend">
+                    <span style="font-size:0.68rem;color:var(--text-muted)">Less</span>
+                    <div class="cal-leg-cells">
+                        <div class="hm-cell hm-0"></div>
+                        <div class="hm-cell hm-1"></div>
+                        <div class="hm-cell hm-2"></div>
+                        <div class="hm-cell hm-3"></div>
+                        <div class="hm-cell hm-4"></div>
+                    </div>
+                    <span style="font-size:0.68rem;color:var(--text-muted)">More</span>
+                </div>
+            </div>
+
+            <!-- Top Topics -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">🏆 Top Performing Topics</h2>
+                </div>
+                <div class="topic-ranks">
+                    <div class="tr-item">
+                        <span class="tr-rank gold">1</span>
+                        <div class="tr-info"><span class="tr-name">Parliamentary Procedures</span><span
+                                class="tr-meta">Polity · 96% accuracy</span></div>
+                        <div class="tr-bar" style="--w:96%"></div>
+                    </div>
+                    <div class="tr-item">
+                        <span class="tr-rank silver">2</span>
+                        <div class="tr-info"><span class="tr-name">Indian River Systems</span><span
+                                class="tr-meta">Geography · 91% accuracy</span></div>
+                        <div class="tr-bar" style="--w:91%"></div>
+                    </div>
+                    <div class="tr-item">
+                        <span class="tr-rank bronze">3</span>
+                        <div class="tr-info"><span class="tr-name">Fundamental Rights</span><span class="tr-meta">Polity
+                                · 88% accuracy</span></div>
+                        <div class="tr-bar" style="--w:88%"></div>
+                    </div>
+                    <div class="tr-item">
+                        <span class="tr-rank">4</span>
+                        <div class="tr-info"><span class="tr-name">Freedom Movement Events</span><span
+                                class="tr-meta">History · 85% accuracy</span></div>
+                        <div class="tr-bar" style="--w:85%"></div>
+                    </div>
+                    <div class="tr-item">
+                        <span class="tr-rank">5</span>
+                        <div class="tr-info"><span class="tr-name">Biodiversity Hotspots</span><span
+                                class="tr-meta">Environment · 83% accuracy</span></div>
+                        <div class="tr-bar" style="--w:83%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Weak Topics -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="card-title">⚠️ Focus Areas</h2>
+                    <span class="card-badge"
+                        style="background:rgba(244,63,94,0.15);color:var(--accent-rose);border-color:rgba(244,63,94,0.3)">Needs
+                        Work</span>
+                </div>
+                <div class="weak-topics">
+                    <div class="weak-item">
+                        <div class="weak-icon">📈</div>
+                        <div class="weak-info">
+                            <span class="weak-name">Monetary Policy Tools</span>
+                            <span class="weak-meta">Economy · 38% accuracy · 13 wrong</span>
+                        </div>
+                        <button class="weak-practice btn-secondary" style="padding:5px 12px;font-size:0.72rem"
+                            onclick="window.location='pyq.html'">Practice</button>
+                    </div>
+                    <div class="weak-item">
+                        <div class="weak-icon">🔢</div>
+                        <div class="weak-info">
+                            <span class="weak-name">Index Numbers & Data</span>
+                            <span class="weak-meta">CSAT · 41% accuracy · 9 wrong</span>
+                        </div>
+                        <button class="weak-practice btn-secondary" style="padding:5px 12px;font-size:0.72rem"
+                            onclick="window.location='tests.html'">Practice</button>
+                    </div>
+                    <div class="weak-item">
+                        <div class="weak-icon">🏛️</div>
+                        <div class="weak-info">
+                            <span class="weak-name">Mughal Foreign Policy</span>
+                            <span class="weak-meta">History · 44% accuracy · 8 wrong</span>
+                        </div>
+                        <button class="weak-practice btn-secondary" style="padding:5px 12px;font-size:0.72rem"
+                            onclick="window.location='pyq.html'">Practice</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Readiness Meter -->
+            <div class="card readiness-card">
+                <div class="card-header">
+                    <h2 class="card-title">🎯 Prelims Readiness</h2>
+                </div>
+                <div class="readiness-meter">
+                    <div class="rm-gauge">
+                        <svg viewBox="0 0 200 110" class="gauge-svg">
+                            <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="rgba(255,255,255,0.07)"
+                                stroke-width="12" stroke-linecap="round" />
+                            <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="url(#gaugeGrad)"
+                                stroke-width="12" stroke-linecap="round" stroke-dasharray="220" stroke-dashoffset="88"
+                                id="gaugeFill" />
+                            <defs>
+                                <linearGradient id="gaugeGrad" x1="0" y1="0" x2="1" y2="0">
+                                    <stop offset="0%" stop-color="#f43f5e" />
+                                    <stop offset="50%" stop-color="#f59e0b" />
+                                    <stop offset="100%" stop-color="#10b981" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="rm-value">62%</div>
+                        <div class="rm-label">Ready</div>
+                    </div>
+                    <div class="readiness-breakdown">
+                        <div class="rb-item"><span class="rb-label">Syllabus Coverage</span><span
+                                class="rb-val">61%</span></div>
+                        <div class="rb-item"><span class="rb-label">Accuracy</span><span class="rb-val">73%</span></div>
+                        <div class="rb-item"><span class="rb-label">PYQ Coverage</span><span class="rb-val">52%</span>
+                        </div>
+                        <div class="rb-item"><span class="rb-label">Current Affairs</span><span
+                                class="rb-val">55%</span></div>
+                        <div class="rb-item"><span class="rb-label">Mock Scores</span><span class="rb-val">68%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <button class="ai-float-btn" id="aiFloatBtn"><span>🤖</span><span class="ai-pulse"></span></button>
+    <div class="ai-panel" id="aiPanel">
+        <div class="ai-panel-header">
+            <div class="ai-panel-title"><span>🤖</span><span>AI Tutor</span><span class="ai-badge">Gemini</span></div>
+            <button class="ai-close" id="aiClose">✕</button>
+        </div>
+        <div class="ai-messages" id="aiMessages">
+            <div class="ai-msg ai-msg-bot">
+                <div class="ai-msg-avatar">🤖</div>
+                <div class="ai-msg-text">Want me to suggest a study plan based on your weak areas?</div>
+            </div>
+        </div>
+        <div class="ai-input-wrap"><input type="text" class="ai-input" id="aiInput"
+                placeholder="Ask about your performance..." /><button class="ai-send" id="aiSend">➤</button></div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/analytics.js"></script>
+</body>
+
+</html>
